@@ -1,0 +1,30 @@
+
+h1, h2, h3, h4 {
+    color: green;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+
+}
+
+.content {
+    background-color: greenyellow;
+    border: 2px solid;
+    padding: 8px;
+    width: 30%;
+}
+.Attractions {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: azure;
+    padding: 8px;
+    border: 2px solid;
+    text-align: center;
+}
+

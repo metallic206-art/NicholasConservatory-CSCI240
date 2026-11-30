@@ -1,0 +1,30 @@
+h1, h2 {
+    color: green;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+
+}
+
+.plants {
+    flex: 130px;
+    background-color: greenyellow;
+    border: 2px solid;
+    padding: 8px;
+    width: 30%;
+}
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    background-color: azure;
+    padding: 10px;
+    border: 2px solid;
+    text-align: center;
+}
